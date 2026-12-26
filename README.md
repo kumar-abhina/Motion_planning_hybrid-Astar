@@ -2,6 +2,8 @@
 
 Path planning for car-like robots using Hybrid A*.
 
+![Path found by Hybrid A* from the start pose to the goal pose, around four obstacles](hybrid_astar_result.png)
+
 ## Files
 
 - `hybrid_astar.py` - Hybrid A* implementation for non-holonomic vehicles
